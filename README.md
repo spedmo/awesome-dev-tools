@@ -143,6 +143,12 @@ We encourage contributions from the community, so if you have a favorite develop
 - [ByteTools QR Generator](https://bytetools.io/qr-generator/) - Generate QR codes including WiFi QR codes. Works offline.
 - [ByteTools Regex Test](https://bytetools.io/regex-tester/) - Free regex test tool with real-time matching and examples.
 - [ByteTools URL Encoder](https://bytetools.io/url-encoder/) - Encode and decode URLs safely for query parameters and API endpoints.
+- [cidrhelper](https://cidrhelper.com) - Break a CIDR block down into its network address, usable host range, subnet mask, and address count. IPv4 and IPv6, including /31 point-to-point links.
+- [cronsaidwhat](https://cronsaidwhat.com) - Explain a cron expression in plain English and preview its next run times, in UTC and your own timezone.
+- [diffthesetwo](https://diffthesetwo.com) - Compare two blocks of text line by line and word by word. Runs entirely in the browser.
+- [epochtohuman](https://epochtohuman.com) - Convert a Unix timestamp to a readable date. Detects seconds, milliseconds, microseconds, and nanoseconds automatically.
+- [formatthisjson](https://formatthisjson.com) - Format and validate JSON, with syntax errors reported at the exact line and column. Nothing is uploaded.
+- [testthisregex](https://testthisregex.com) - Test a regular expression with live match highlighting and a breakdown of capture groups.
 
 ##### Client-side
 
